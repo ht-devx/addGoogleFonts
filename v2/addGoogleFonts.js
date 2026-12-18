@@ -53,6 +53,9 @@ window.addGoogleFonts = (googleFontsList, opts) => {
       gFontsArray.push(googleFontsList)
     }
 
+    // remove dupes and empty vals
+    gFontsArray = [...new Set(gFontsArray.filter(x => Object.keys(x).length > 0))]
+
     /*----- MAIN FETCH -----*/
     fetch("https://glen-api.gitlab.io/public/gfonts-latest.json")
     .then(r => r.json())
