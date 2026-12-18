@@ -5,8 +5,9 @@ A plugin that quickly imports all available styles (such as bold and italic vari
 **Preview / Demo:** [jsfiddle.net/ht_dev/4n8xk2p3](https://jsfiddle.net/ht_dev/4n8xk2p3)\
 **Author:** HT ([@ ht-devx](https://github.com/ht-devx))\
 **Release date:** 2024-03-08\
-**Last updated:** 2026-12-17 9:20PM [UTC-7]\
-**Version:** 2.0.1 (2025-12-17)
+**Version:** 2.0.2 (2026-12-17)\
+**Last updated:** 2026-12-17 10:01PM [UTC-7]\
+**Changelog:** [here](https://github.com/ht-devx/addGoogleFonts/blob/main/CHANGELOG.md)
 
 ---
 
@@ -69,6 +70,11 @@ You can switch the provider from Google Fonts to [Bunny Fonts](https://fonts.bun
 addGoogleFonts("Albert Sans", "Caudex", {
     bunnyFonts: true
 });
+```
+
+You can speed up the loading (ever so slightly) by adding this preload (near the start of `<head>` and *before* the `addGoogleFonts` script):
+```html
+<link rel="preload" href="https://glen-api.gitlab.io/public/gfonts-latest.json" as="fetch" crossorigin>
 ```
 
 ---

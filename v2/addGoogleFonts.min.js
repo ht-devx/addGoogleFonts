@@ -5,7 +5,7 @@
     (i.e. italic & bold weight variants)
     
     * Author: HT (@ht-devx)
-    * v2.0.1
+    * v2.0.2
     * MIT License
     
     github.com/ht-devx/addGoogleFonts
